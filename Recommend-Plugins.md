@@ -1,11 +1,9 @@
 ### Tools
 
-| Title | Description |
+| Name | Description |
 |---|---|
-| [react-native-camera](https://github.com/react-native-community/react-native-camera) | |
-
-
-[react-native-splash-screen](https://github.com/crazycodeboy/react-native-splash-screen) | used to remove the gap in between the splash screen and the react native app firing up
+| [react-native-camera](https://github.com/react-native-community/react-native-camera) | Creating Camera interfaces and also supports barcode scanning |
+| [react-native-splash-screen](https://github.com/crazycodeboy/react-native-splash-screen) | Used to remove the gap in between the splash screen and the react native app firing up |
 
 ### UI
 
