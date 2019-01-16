@@ -1,10 +1,14 @@
-### Geolocation
+### Background Geolocation
 
 * [react-native-background-geolocation](https://github.com/transistorsoft/react-native-background-geolocation)
 
 ### Offline Support
 
 * [react-native-offline](https://github.com/rgommezz/react-native-offline)
+
+### Image Caching
+
+* [react-native-fast-image](https://github.com/DylanVann/react-native-fast-image)
 
 ### Camera
 
@@ -35,7 +39,7 @@ _Used to remove the gap in between the splash screen and the react native app fi
 
 ### File Transfer / Access
 
-* [react-native-fetch-blob](https://github.com/wkh237/react-native-fetch-blob)
+* [rn-fetch-blob](https://github.com/joltup/rn-fetch-blob)
 * [react-native-fs](https://github.com/itinance/react-native-fs)
 
 ### User Permissions
